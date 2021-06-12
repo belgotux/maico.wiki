@@ -44,3 +44,5 @@ Alarme,,14,1181"
 Voici les résultats « bruts » du plugin une fois le script /var/www/html/plugins/script/data/maico.sh exécuté manuellement, il suffit d’afficher uniquement les éléments que l’on souhaite.
 
 ![image](https://user-images.githubusercontent.com/11537542/121786633-5f202180-cbc1-11eb-87c4-f7e362cbb7d6.png)
+
+Le script est mis en cron via jeedom par la suite afin que tout soit inclus dans le backup. Pas de cron manuel sur le côté.
