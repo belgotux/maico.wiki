@@ -10,6 +10,7 @@ Les paquets suivants sont nécessaires : `curl libc-bin libxml2-utils`
 ## Aller plus loin
 - [Alerte de remplacement de filtre](../Alerte-de-remplacement-de-filtre)
 - [App mobile et définition des types génériques](../App-Mobile-et-d%C3%A9finition-des-types-g%C3%A9n%C3%A9riques)
+- [Calcul du rendement de la VMC](../Calcul-du-rendement-de-la-VMC)
 
 ## Aide
 
